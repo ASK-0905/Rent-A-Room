@@ -1,0 +1,38 @@
+:root {
+  /* Primary Orange & Ash Palette */
+  --primary-orange: #F97316;
+  --primary-orange-hover: #EA580C;
+  --secondary-orange: #FB923C;
+  --light-orange: #FFF7ED;
+  --orange-border: #FED7AA;
+  --ash-grey: #E5E7EB;
+  --ash-light: #F3F4F6;
+  --ash-muted: #9CA3AF;
+  --dark-ash: #374151;
+  --background: #FAFAFA;
+  --white: #FFFFFF;
+  --text: #1F2937;
+  --text-secondary: #6B7280;
+
+  /* Status Colors */
+  --success: #16A34A;
+  --success-bg: #DCFCE7;
+  --warning: #D97706;
+  --warning-bg: #FEF3C7;
+  --danger: #DC2626;
+  --danger-bg: #FEE2E2;
+
+  /* Radii & Shadows */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 16px 40px rgba(15, 23, 42, 0.12);
+  --shadow-orange: 0 8px 20px rgba(249, 115, 22, 0.25);
+
+  /* Typography & Motion */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --transition: 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+}
